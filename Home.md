@@ -1,1 +1,1 @@
-See API Docs
+[API Docs](https://github.com/vincentntang/MERN-Redux-SocialDevs/wiki/API-Docs)
