@@ -1,31 +1,3 @@
-# React Redux Dev Connector
-
-To test your files locally, you can download the Postman sample starter here
-
-## Running API tests locally
-
-To locally run the provided Postman collection against your backend, execute:
-
-```
-APIURL=http://localhost:5000/api/
-```
-
-### Authentication Header:
-
-`Authorization: Token jwt.token.here`
-
-## JSON Objects returned by API:
-
-Make sure the right content type like `Content-Type: application/json; charset=utf-8` is correctly returned.
-
-Password encrypted via JWT, avatar if username match pulled from gravatar
-
-_Data is pulled from MongoDB instance, and scrubbed of auto-generated values_
-
-## JSON Data stored on MongoDB instance
-
-_Data is defined in models/schema_
-
 Users
 
 ```JSON
@@ -97,3 +69,5 @@ Posts
     "__v": 2
 }
 ```
+
+---
