@@ -2,11 +2,9 @@
 
 Production: `https://socialdevs.herokuapp.com/api`
 
-## Registration
+## Data returned by JSON API
 
-Register a new user
-
-`POST /users/register
+### Users
 
 ```JSON
 {
@@ -24,7 +22,7 @@ Register a new user
 }
 ```
 
-Profiles
+### Profiles
 
 ```JSON
 {
@@ -56,7 +54,7 @@ Profiles
 }
 ```
 
-Posts
+### Posts
 
 ```JSON
 {
@@ -79,3 +77,5 @@ Posts
 ```
 
 ---
+
+## Routes
