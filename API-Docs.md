@@ -22,12 +22,6 @@ Password encrypted via JWT, avatar if username match pulled from gravatar
 
 _Data is pulled from MongoDB instance, and scrubbed of auto-generated values_
 
-See the associated folders for responses
-
-- [post](post.md)
-- [user](user.md)
-- [profile](profile.md)
-
 ## JSON Data stored on MongoDB instance
 
 _Data is defined in models/schema_
