@@ -78,4 +78,8 @@ Production: `https://socialdevs.herokuapp.com/api`
 
 ---
 
-## Routes
+## Endpoints
+
+### Registration
+
+`POST /register`
