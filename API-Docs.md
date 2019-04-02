@@ -83,3 +83,5 @@ Production: `https://socialdevs.herokuapp.com/api`
 ### Registration
 
 `POST /register`
+
+tba not finished
