@@ -105,12 +105,3 @@ Posts
     "__v": 2
 }
 ```
-
-## QUICKSTART
-
-Import the [SocialDevs_V1.0.0.json](SocialDevs_V1.0.0.json) file into postman to get up and running quickly
-
-## TODOS
-
-- [] Reduce documentation size
-- [] Clean up the data, why are there so many ID's everywhere?
