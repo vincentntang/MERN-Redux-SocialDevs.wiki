@@ -26,8 +26,6 @@ _Data is pulled from MongoDB instance, and scrubbed of auto-generated values_
 
 _Data is defined in models/schema_
 
-_\_\_v_ are autoassigned keys from MongoDB instance (needs cleanup)
-
 Users
 
 ```JSON
