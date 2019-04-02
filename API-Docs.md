@@ -1,4 +1,12 @@
-Users
+## Base URL
+
+Production: `https://socialdevs.herokuapp.com/api`
+
+## Registration
+
+Register a new user
+
+`POST /users/register
 
 ```JSON
 {
